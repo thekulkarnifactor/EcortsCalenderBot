@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive files
+ecourts_webapp/data/credentials.json
+ecourts_webapp/data/token_calendar.pickle
+ecourts_webapp/data/*.pickle
+ecourts_webapp/data/secret.key
+ecourts_webapp/data/*.db
+ecourts_webapp/data/*.xlsx
+ecourts_webapp/data/*.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
